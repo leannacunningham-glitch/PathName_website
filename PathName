@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pathname Projects - Home Page</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Welcome to the Pathname Project</h1>
+    <h3>Description</h3>
+    <p>The purpose of the this project is to help you understand how path names work. You will use default, absolute and relative pathnames in order to make this sample website work correctly. </p>
+
+    <p>Remember, path names are much like a road map. They are instructions to the computer as to where to go find things. Pathnames are used to tell the webpage where to go find other pages in the website, images, documents and other elements that may be stored somewhere on a website.</p>
+
+    <h3>Instructions:</h3>
+
+    <p>1. Use a default path name to create a link to the page named aboutus.html. Place that link in a paragraph below this one.</p>
+
+    <p><a href="aboutus.html">Go to About Us Page</a></p>
+
+    <p>2. Use a relative path name to create a link to the page named products.html. Place the link in a paragraph below this one.</p>
+
+    <p><a href="webpages/products.html">Go to Products Page</a></p>
+
+    <p>3. Use a relative path name to create a link to the page named academics.html. Place the link in a paragraph below this one.</p>
+
+    <p><a href="academics.html">Go to Academics Page</a></p>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>BSEN306 Pathnames Project - About Us page</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Welcome to the About us Page</h1>
+    <p>1. Create a hyperlink in this page that will return the user to the home page. Place the link in a paragraph located below.</p>
+
+    <p><a href="home.html">Return to Home Page</a></p>
+
+    <p>2. Create a link to the products.html page located in the webpages subfolder. Place the link in a paragraph located below.</p>
+
+    <p><a href="webpages/products.html">Go to Products Page</a></p>
+
+    <p>3. Place a hyperlink to the DMACC home page. This is an example of an absolute path.</p>
+
+    <p><a href="https://www.dmacc.edu">Visit DMACC Home Page</a></p>
+
+    <p>4. Place the image named denson.jpg on this page. Place the image below this paragraph.</p>
+
+    <img src="denson.jpg" alt="Denson">
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pathnames Project - Academics page</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Welcome to the Academics Page</h1>
+
+    <p>1. Create a link on this page that will return the user to the home page of this site. Place the link in a paragraph below this one.</p>
+
+    <p><a href="home.html">Return to Home Page</a></p>
+
+    <p>2. Create a link on this page that will take the user to the products of this site. Place the link in a paragraph below this one.</p>
+
+    <p><a href="webpages/products.html">Go to Products Page</a></p>
+
+    <p>3. Place the image called students.jpg on this page. Place the image below this paragraph.</p>
+
+    <img src="students.jpg" alt="Students">
+
+    <p>4. Create a link to display the Career Advantage Brochure. Include a target element so that the brochure opens in a new tab. Place the link below this paragraph.</p>
+
+    <p><a href="Career_Advantage_Brochure.pdf" target="_blank">Download Career Advantage Brochure</a></p>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pathnames Project - Products Page</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>This is the Products Page</h1>
+
+    <p>1. Place the image called books.jpg on this page following this paragraph.</p>
+
+    <img src="books.jpg" alt="Books">
+
+    <p>2. Create a hyperlink that will return the user to the home page of this site. Place the link in a paragraph following this one.</p>
+
+    <p><a href="../home.html">Return to Home Page</a></p>
+
+    <p>3. Create a hyperlink that will take the user to the academics page of this site. Place the link in a paragraph following this one.</p>
+
+    <p><a href="../academics.html">Go to Academics Page</a></p>
+
+</body>
+</html>
